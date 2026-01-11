@@ -1,2 +1,2 @@
-# mips-
-Política de Privacidade
+# ANRA App
+Política de Privacidade e Termos de Uso.

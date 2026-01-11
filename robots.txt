@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://myjobwell.github.io/mips-/sitemap.xml
+Sitemap: https://myjobwell.github.io/anra-terms-of-use/sitemap.xml
